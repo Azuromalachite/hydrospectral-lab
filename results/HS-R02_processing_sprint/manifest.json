@@ -1,0 +1,155 @@
+{
+  "counts": {
+    "Chla_b0_paired": {
+      "attempted": 2840,
+      "completed": 2800,
+      "denominator": 2840,
+      "excluded": 40,
+      "exclusion_reasons": {
+        "missing_b0_ratio_or_avw": 40
+      },
+      "failed": 0
+    },
+    "Chla_primary_400_800": {
+      "attempted": 7572,
+      "completed": 2840,
+      "denominator": 7572,
+      "excluded": 4732,
+      "exclusion_reasons": {
+        "incomplete_rrs_window": 987,
+        "missing_or_nonpositive_target": 2441,
+        "missing_site_group": 0,
+        "optically_derived_chla_circularity": 0,
+        "qc_flagged": 1304
+      },
+      "failed": 0
+    },
+    "TSS_b0_paired": {
+      "attempted": 3038,
+      "completed": 3027,
+      "denominator": 3038,
+      "excluded": 11,
+      "exclusion_reasons": {
+        "missing_b0_ratio_or_avw": 11
+      },
+      "failed": 0
+    },
+    "TSS_primary_400_800": {
+      "attempted": 7572,
+      "completed": 3038,
+      "denominator": 7572,
+      "excluded": 4534,
+      "exclusion_reasons": {
+        "incomplete_rrs_window": 434,
+        "missing_or_nonpositive_target": 2951,
+        "missing_site_group": 0,
+        "qc_flagged": 1149
+      },
+      "failed": 0
+    },
+    "aCDOM440_b0_paired": {
+      "attempted": 2709,
+      "completed": 2677,
+      "denominator": 2709,
+      "excluded": 32,
+      "exclusion_reasons": {
+        "missing_b0_ratio_or_avw": 32
+      },
+      "failed": 0
+    },
+    "aCDOM440_primary_400_800": {
+      "attempted": 7572,
+      "completed": 2709,
+      "denominator": 7572,
+      "excluded": 4863,
+      "exclusion_reasons": {
+        "incomplete_rrs_window": 683,
+        "missing_or_nonpositive_target": 3185,
+        "missing_site_group": 0,
+        "qc_flagged": 995
+      },
+      "failed": 0
+    }
+  },
+  "experiment_id": "HS-R02-processing-sprint",
+  "extra": {
+    "bootstrap_sign_convention": "RMSE(candidate)-RMSE(reference); negative values favor candidate",
+    "decision_rule_summary": "No confirmatory Interesting adjudication. Stop if OWT/derivatives/unmixing do not reopen a clear matched HS vs S3/B0 gain under this Ridge probe.",
+    "output_sha256": {
+      "README.md": "3ebde6221a9b5f6e0bdad8b74022891b16197e09b41e0cf024a1089c85dedfb6",
+      "findings.md": "b3a255070abb73a80de796fde72f954c78330e55ccff78c3e03e811407889681",
+      "metrics.csv": "3aeec24441a79358016e490cbf5ece54ff1d022e6cf097a4d8644fe26db92d99",
+      "owt_strata_deltas.csv": "18be8b6d244a43c7d05da673d65b3603e2c75544338d8a44127c97ccf4f847c1",
+      "owt_strata_metrics.csv": "5b2396a60baefd55bac11c48cad00243afd5ee804c506741cddd3eb7cacb4ac2",
+      "paired_deltas.csv": "3f1c3a31db348670977206d746324064acb87fa38647baf78be555876858d476"
+    },
+    "owt_method": "train-fold AVW-quartile SAM archetypes (not Spyrakos/pyOWT)",
+    "script_in_commit": false,
+    "stop_notes": [
+      "Frozen Interesting gate left unchanged.",
+      "Chla/site_kfold OWT counts: Q2_blue_green_AVW=888, Q3_green_AVW=719, Q4_reddest_AVW=684, Q1_bluest_AVW=549",
+      "Chla/dataset_kfold OWT counts: Q2_blue_green_AVW=879, Q3_green_AVW=714, Q4_reddest_AVW=690, Q1_bluest_AVW=557",
+      "TSS/site_kfold OWT counts: Q2_blue_green_AVW=900, Q3_green_AVW=793, Q4_reddest_AVW=761, Q1_bluest_AVW=584",
+      "TSS/dataset_kfold OWT counts: Q2_blue_green_AVW=884, Q3_green_AVW=840, Q4_reddest_AVW=736, Q1_bluest_AVW=578",
+      "aCDOM440/site_kfold OWT counts: Q2_blue_green_AVW=733, Q4_reddest_AVW=714, Q3_green_AVW=710, Q1_bluest_AVW=552",
+      "aCDOM440/dataset_kfold OWT counts: Q3_green_AVW=752, Q4_reddest_AVW=691, Q2_blue_green_AVW=639, Q1_bluest_AVW=627",
+      "HS-R02 Interesting gate was NOT retuned; flags below are exploratory observations only.",
+      "Global Chla Ridge HS_401_l2 vs S3+B0 Interesting-like on both holdouts: False",
+      "OWT strata with Chla HS vs S3 delta<=-0.03 and CI<0: site_kfold:Q2_blue_green_AVW delta=-0.1029, site_kfold:Q3_green_AVW delta=-0.0672, dataset_kfold:Q2_blue_green_AVW delta=-0.0374, dataset_kfold:Q4_reddest_AVW delta=-0.0336",
+      "Derivatives vs matched S3 (delta<=-0.03 & CI<0): site_kfold, dataset_kfold",
+      "Derivatives vs B0_ratio paired (delta<=-0.03 & CI<0): site_kfold, dataset_kfold",
+      "Chla Ridge HS_deriv_l2 Interesting-like vs S3+B0 on both holdouts (exploratory only): True",
+      "NMF5 unmixing vs matched S3 (delta<=-0.03 & CI<0): none",
+      "STOP CONDITION NOT MET for null-closure: OWT concentration and/or derivative arms showed exploratory matched-gain flags (derivatives look Interesting-like for Chla Ridge vs S3+B0 here). Record as prior exposure; any confirmatory claim requires promote/* + new pre-registration (never merge this sprint). Do not expand NMF endmember libraries on this branch after the weak/negative NMF probe."
+    ],
+    "targets": [
+      "Chla",
+      "TSS",
+      "aCDOM440"
+    ]
+  },
+  "git_commit": "155fb063496e7b400b4ec6636edb975df364f6f4",
+  "git_tree_clean": false,
+  "inputs_sha256": {
+    "src.esa-s2a-msi-srf": "42be3ebd8bfcbde11c37caeb2e2fdda65fefa8d2b6f8329559b7806d02cdc9e2",
+    "src.esa-s3a-olci-srf": "e2806df83b6a874e1b5ecd98bd56c70368e4bca6c75e6c7bad6b472cdc5fef7d",
+    "src.gloria-2022": "f5ad5106d5fd74f0d874085a23e4189302e7409aed9f82d629ae6cdb47d21f14"
+  },
+  "measurement_contract": "hydrospectral.numeric/1",
+  "prior_exposure": "HS-R02 official-SRF retained package (results/HS-R02_official_srf_retrieval/) and protocol/amendment pre-registrations/2026-11-26-hs-r02-official-srf-retrieval.md; Interesting gate not retuned on this sprint branch",
+  "randomness": {
+    "pairing_rule": "Matched L2 optical arms on primary cohort; B0 contrasts on b0 complete-case intersection with paired group CV rebuilt on that subset",
+    "seed": 2026
+  },
+  "runtime": {
+    "implementation": "CPython",
+    "packages": {
+      "colour-science": "0.4.7",
+      "h5py": "3.16.0",
+      "hydrospectral": "0.4.0.dev0",
+      "jsonschema": "4.26.0",
+      "numpy": "2.5.5",
+      "pandas": "3.1.1",
+      "pyyaml": "6.0.4",
+      "scipy": "1.18.1"
+    },
+    "platform": "Linux-6.12.113+-x86_64-with-glibc2.39",
+    "python_version": "3.12.3"
+  },
+  "schema_version": 1,
+  "script": {
+    "path": "results/HS-R02_processing_sprint/run_sprint.py",
+    "sha256": "753bc66cd3db11492ddae26584aac9d1a871aa33037a5e06f63aafd0cef4f623"
+  },
+  "status": "exploratory",
+  "title": "Exploratory HS-R02 follow-on: OWT strata, spectral derivatives, and NMF unmixing-style arms (never merge as confirmed)",
+  "units": {
+    "Chla": "ug/L",
+    "Rrs": "sr^-1",
+    "TSS": "mg/L",
+    "aCDOM440": "m^-1",
+    "delta": "log10(target_unit)",
+    "equal_group_log10_rmse": "log10(target_unit)",
+    "raw_mdsa": "percent"
+  }
+}
